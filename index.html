@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{if(localStorage.getItem('lang'))return}catch(e){}
+var m={uk:'uk',fi:'fi',sv:'sv',nb:'no',nn:'no',no:'no'},l=navigator.languages||[navigator.language||''];
+for(var i=0;i<l.length;i++){var c=(l[i]||'').toLowerCase().split('-')[0];if(c==='en')return;
+if(m[c]){location.replace(m[c]+'/'+location.pathname.split('/').pop()+location.hash);return}}})();</script>
 <title>Dockonomy — calm, private budgeting for Mac, iPhone and iPad</title>
 <meta name="description" content="See what’s left for today, what’s still due this month and where your money goes. No bank logins, no ads, synced through your own iCloud.">
 <meta name="color-scheme" content="light dark">
@@ -11,6 +15,9 @@
 <link rel="canonical" href="https://dockonomy.com/">
 <link rel="alternate" hreflang="en" href="https://dockonomy.com/">
 <link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/">
+<link rel="alternate" hreflang="fi" href="https://dockonomy.com/fi/">
+<link rel="alternate" hreflang="sv" href="https://dockonomy.com/sv/">
+<link rel="alternate" hreflang="nb" href="https://dockonomy.com/no/">
 <link rel="alternate" hreflang="x-default" href="https://dockonomy.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dockonomy — calm, private budgeting for Mac, iPhone and iPad">
@@ -29,7 +36,6 @@
     <nav>
       <a class="hide-s" href="index.html#features">Features</a>
       <a class="hide-s" href="index.html#privacy">Privacy</a>
-      <a href="uk/index.html" hreflang="uk" lang="uk" title="Українська">UA</a>
     </nav>
   </div>
 </header>
@@ -103,7 +109,12 @@
     <span class="foot-links">
       <a href="privacy.html">Privacy Policy</a>
       <a href="mailto:contact@dockonomy.com">Contact</a>
-      <a href="uk/index.html" hreflang="uk" lang="uk">Українська</a>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="uk/index.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="fi/index.html" hreflang="fi" lang="fi" onclick="try{localStorage.setItem('lang','fi')}catch(e){}">Suomi</a>
+      <a href="sv/index.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+      <a href="no/index.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
     </span>
   </div>
 </footer>
