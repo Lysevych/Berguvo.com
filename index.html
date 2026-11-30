@@ -111,7 +111,7 @@ if(m[c]){location.replace(m[c]+'/'+location.pathname.split('/').pop()+location.h
     <span>© 2026 Dockonomy. All rights reserved.</span>
     <span class="foot-links">
       <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:contact@dockonomy.com">Contact</a>
+      <a class="mail" data-u="support" data-d="dockonomy.com">Contact</a><noscript> support (at) dockonomy.com</noscript>
     </span>
     <span class="foot-links foot-langs">
       <a href="uk/index.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
@@ -121,5 +121,8 @@ if(m[c]){location.replace(m[c]+'/'+location.pathname.split('/').pop()+location.h
     </span>
   </div>
 </footer>
+<script>document.addEventListener('DOMContentLoaded',function(){var a=document.querySelectorAll('a.mail');
+for(var i=0;i<a.length;i++){var e=a[i].getAttribute('data-u')+'@'+a[i].getAttribute('data-d');
+a[i].href='mai'+'lto:'+e;if(!a[i].textContent)a[i].textContent=e}});</script>
 </body>
 </html>
