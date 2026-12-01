@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{if(localStorage.getItem('lang'))return}catch(e){}
+var m={uk:'uk'},l=navigator.languages||[navigator.language||''];
+for(var i=0;i<l.length;i++){var c=(l[i]||'').toLowerCase().split('-')[0];if(c==='en')return;
+if(m[c]){location.replace('../'+m[c]+'/help/'+location.pathname.split('/').pop()+location.hash);return}}})();</script>
+<title>Importing statements — Help — Dockonomy</title>
+<meta name="description" content="How to import a CSV or Excel bank statement into Dockonomy, review categories, avoid duplicates and undo an import.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://dockonomy.com/help/import.html">
+<link rel="alternate" hreflang="en" href="https://dockonomy.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://dockonomy.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Importing statements — Help — Dockonomy">
+<meta property="og:description" content="How to import a CSV or Excel bank statement into Dockonomy, review categories, avoid duplicates and undo an import.">
+<meta property="og:url" content="https://dockonomy.com/help/import.html">
+<meta property="og:image" content="https://dockonomy.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../img/apple-touch-icon.png" alt="" width="22" height="22">Dockonomy</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Features</a>
+      <a class="hide-s" href="../index.html#privacy">Privacy</a>
+      <a href="../support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc help">
+  <div class="wrap">
+    <p class="crumbs small"><a href="index.html">Help</a> › Importing statements</p>
+    <h2>Importing statements</h2>
+    <p class='lead'>Instead of typing every transaction, you can import the statement file your bank gives you. Dockonomy never connects to your bank: the file is read on your device only.</p>
+    <nav class="toc" aria-label="On this page"><p class="small">On this page</p><ul><li><a href="#files">Which files work</a></li><li><a href="#import">Import a statement</a></li><li><a href="#duplicates">Duplicates</a></li><li><a href="#rules">Import rules</a></li><li><a href="#undo">Undo an import</a></li></ul></nav>
+    <h3 id="files">Which files work</h3><p>CSV (also TSV and TXT) and Excel (.xlsx), up to 20 MB and 20,000 rows. Older .xls and password-protected files don’t work: save them as .xlsx or CSV first. Any bank works: Dockonomy recognises common column names in English, Ukrainian, Finnish, Swedish and Norwegian, and you can assign the columns yourself.</p><h3 id="import">Import a statement</h3><ol><li>Download the statement from your online bank.</li><li>Choose <b>File</b> › <b>Import Statement…</b> (⇧⌘I) and choose the file.</li><li>Under <b>Account</b>, choose the account the statement belongs to.</li><li>Check the columns. Dockonomy picks <b>Date</b>, <b>Description</b> and <b>Amount</b> (or separate expense and income columns) by itself; change any of them with the menu above the column. Check the <b>Date format</b> and how <b>Amounts</b> are written. For CSV files, <b>Encoding</b> and <b>Delimiter</b> are usually right as they are.<figure class="shot"><img class="" src="../img/help/en/imp-columns.webp" alt="Import Statement: columns" width="700" height="537" decoding="async" loading="lazy"><figcaption>The columns of the statement, and how dates and amounts are written.</figcaption></figure></li><li>Click <b>Next</b>. The review shows every row with a suggested category and where it came from: <b>Same as last time</b>, <b>Matched automatically</b>, from your bank, or by a rule.<figure class="shot"><img class="" src="../img/help/en/imp-review.webp" alt="Import Statement: review" width="700" height="537" decoding="async" loading="lazy"><figcaption>Review the categories. Only selected rows are imported.</figcaption></figure></li><li>To change a category, click it and choose another. You can also create a category here, or mark the row as a transfer to another of your accounts.<figure class="shot"><img class="" src="../img/help/en/imp-category.webp" alt="Choosing a category during import" width="700" height="537" decoding="async" loading="lazy"><figcaption>A salary that had no category yet.</figcaption></figure></li><li>Click <b>Import</b>, then confirm. Click <b>Done</b>.<figure class="shot"><img class="" src="../img/help/en/imp-done.webp" alt="Import finished" width="700" height="75" decoding="async" loading="lazy"><figcaption>How many transactions were imported, and new import rules.</figcaption></figure></li></ol><p class="note"><b>Tip:</b> <b>Template</b> (at the bottom left) saves the column setup, so the next statement from the same bank needs no changes.</p><h3 id="duplicates">Duplicates</h3><p>Rows you imported before are marked <b>Already recorded</b>. A row that looks like a transaction you entered by hand (same amount, a few days apart) is marked as a possible duplicate. Both start unselected. Select a row only if it really is a different purchase.</p><h3 id="rules">Import rules</h3><p>When you change a category in the review, the row is marked <b>Will be saved</b>: next time, rows like it get the same category. You can see and change these rules, and add your own, in <b>Dockonomy</b> › <b>Settings…</b> › <b>Import Rules</b>. Double-click a rule to edit it.</p><figure class="shot"><img class="" src="../img/help/en/set-rule-edit.webp" alt="Editing an import rule" width="660" height="728" decoding="async" loading="lazy"><figcaption>If the description contains these words, then assign this category.</figcaption></figure><p>A rule says: <b>If</b> the description contains certain words (and, optionally, the direction, amount or account match), <b>Then</b> <b>Assign Category</b>, <b>Don’t Import</b> or record a <b>Transfer Between Accounts</b>. Rules are checked in list order; the first match applies.</p><h3 id="undo">Undo an import</h3><p>Choose <b>File</b> › <b>Import History…</b>. Every import is listed with its file, date, account and number of transactions. Click <b>Undo…</b> to remove that import’s transactions, and any rules and categories it created.</p><figure class="shot"><img class="" src="../img/help/en/imp-history.webp" alt="Import History" width="620" height="479" decoding="async" loading="lazy"><figcaption>Every import can be undone.</figcaption></figure><p class="note"><b>On iPhone and iPad:</b> open <b>Transactions</b> and choose More (…) › <b>Import Statement…</b>. Import History is in <b>Settings</b>.</p>
+    <nav class="pager"><a class="prev" href="analytics.html">‹ Analytics</a><a href="index.html">All topics</a><a class="next" href="settings-sync-backup.html">Settings, sync and backup ›</a></nav>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Dockonomy. All rights reserved.</span>
+    <span class="foot-links">
+      <a href="../support.html">Support</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a class="mail" href="#">Contact</a><noscript> (enable JavaScript to see the contact address)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../uk/help/import.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLnltb25va2NvZEB0cm9wcHVz').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>
