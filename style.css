@@ -90,3 +90,14 @@ a:hover{text-decoration:underline}
   .foot-in{flex-direction:column}
   .foot-langs{justify-content:flex-start}
 }
+
+/* support */
+.support h3{scroll-margin-top:64px}
+.doc ol,.doc ul{margin:0 0 12px;padding-left:1.3em}
+.doc li{margin-bottom:6px}
+.doc h4{font-size:var(--m);font-weight:600;margin:24px 0 4px}
+.toc{margin:28px 0 8px}
+.toc .small{margin:0 0 8px}
+.toc ul{list-style:none;padding:0;columns:2;column-gap:32px}
+.toc li{break-inside:avoid}
+@media (max-width:560px){.toc ul{columns:1}}
