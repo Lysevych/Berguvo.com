@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tiliotteiden tuonti — Ohje — Dockonomy</title>
+<meta name="description" content="CSV- tai Excel-tiliotteen tuonti Dockonomyyn, kategorioiden tarkistus, kaksoiskappaleet ja tuonnin kumoaminen.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://dockonomy.com/fi/help/import.html">
+<link rel="alternate" hreflang="en" href="https://dockonomy.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/help/import.html">
+<link rel="alternate" hreflang="fi" href="https://dockonomy.com/fi/help/import.html">
+<link rel="alternate" hreflang="sv" href="https://dockonomy.com/sv/help/import.html">
+<link rel="alternate" hreflang="nb" href="https://dockonomy.com/no/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://dockonomy.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiliotteiden tuonti — Ohje — Dockonomy">
+<meta property="og:description" content="CSV- tai Excel-tiliotteen tuonti Dockonomyyn, kategorioiden tarkistus, kaksoiskappaleet ja tuonnin kumoaminen.">
+<meta property="og:url" content="https://dockonomy.com/fi/help/import.html">
+<meta property="og:image" content="https://dockonomy.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../../img/apple-touch-icon.png" alt="" width="22" height="22">Dockonomy</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Ominaisuudet</a>
+      <a class="hide-s" href="../index.html#privacy">Yksityisyys</a>
+      <a href="../help/index.html">Tuki</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc help">
+  <div class="wrap">
+    <p class="crumbs small"><a href="index.html">Ohje</a> › Tiliotteiden tuonti</p>
+    <h2>Tiliotteiden tuonti</h2>
+    <p class='lead'>Jokaista tapahtumaa ei tarvitse kirjoittaa: voit tuoda pankin antaman tiliotetiedoston. Dockonomy ei koskaan muodosta yhteyttä pankkiin: tiedosto luetaan vain laitteellasi.</p>
+    <nav class="toc" aria-label="Tällä sivulla"><p class="small">Tällä sivulla</p><ul><li><a href="#files">Mitkä tiedostot käyvät</a></li><li><a href="#import">Tuo tiliote</a></li><li><a href="#duplicates">Kaksoiskappaleet</a></li><li><a href="#rules">Tuontisäännöt</a></li><li><a href="#undo">Kumoa tuonti</a></li></ul></nav>
+    <h3 id="files">Mitkä tiedostot käyvät</h3><p>CSV (myös TSV ja TXT) ja Excel (.xlsx), enintään 20 Mt ja 20 000 riviä. Vanhat .xls-tiedostot ja salasanalla suojatut tiedostot eivät käy: tallenna ne ensin .xlsx- tai CSV-muotoon. Mikä tahansa pankki käy: Dockonomy tunnistaa yleiset sarakkeiden nimet suomeksi, ruotsiksi, norjaksi, englanniksi ja ukrainaksi, ja sarakkeet voi määrittää itse.</p><h3 id="import">Tuo tiliote</h3><ol><li>Lataa tiliote verkkopankista.</li><li>Valitse <b>Arkisto</b> › <b>Tuo tiliote…</b> (⇧⌘I) ja valitse tiedosto.</li><li>Valitse kohdassa <b>Tili</b> tili, johon tiliote kuuluu.</li><li>Tarkista sarakkeet. Dockonomy löytää päivämäärän, kuvauksen ja summan (tai erilliset meno- ja tulosarakkeet) itse; voit vaihtaa minkä tahansa sarakkeen yläpuolella olevasta valikosta. Tarkista <b>Päivämäärän muoto</b> ja <b>Summat</b>. CSV-tiedostoissa <b>Merkistökoodaus</b> ja <b>Erotin</b> ovat yleensä valmiiksi oikein.<figure class="shot"><img class="" src="../../img/help/fi/imp-columns.webp" alt="Tuo tiliote: sarakkeet" width="700" height="537" decoding="async" loading="lazy"><figcaption>Tiliotteen sarakkeet sekä päivämäärien ja summien muoto.</figcaption></figure></li><li>Valitse <b>Seuraava</b>. Tarkistuksessa jokaisella rivillä on ehdotettu kategoria ja sen lähde: <b>Sama kuin viimeksi</b>, <b>Täsmätty automaattisesti</b>, pankilta tai säännön perusteella.<figure class="shot"><img class="" src="../../img/help/fi/imp-review.webp" alt="Tuo tiliote: tarkistus" width="700" height="537" decoding="async" loading="lazy"><figcaption>Tarkista kategoriat. Vain valitut rivit tuodaan.</figcaption></figure></li><li>Vaihda kategoria osoittamalla sitä ja valitsemalla toinen. Täällä voi myös luoda kategorian tai merkitä rivin siirroksi toiselle omalle tilille.<figure class="shot"><img class="" src="../../img/help/fi/imp-category.webp" alt="Kategorian valinta tuonnissa" width="700" height="537" decoding="async" loading="lazy"><figcaption>Kategoriavalikko: minkä tahansa kategorian voi vaihtaa.</figcaption></figure></li><li>Valitse tuontipainike ja vahvista. Valitse lopuksi <b>Valmis</b>.<figure class="shot"><img class="" src="../../img/help/fi/imp-done.webp" alt="Tuonti valmis" width="700" height="75" decoding="async" loading="lazy"><figcaption>Montako tapahtumaa tuotiin.</figcaption></figure></li></ol><p class="note"><b>Vinkki:</b> <b>Pohja</b> (vasemmassa alakulmassa) tallentaa sarakeasetukset, jolloin saman pankin seuraava tiliote ei vaadi muutoksia.</p><h3 id="duplicates">Kaksoiskappaleet</h3><p>Aiemmin tuodut rivit on merkitty <b>Jo kirjattu</b>. Rivi, joka muistuttaa itse kirjaamaasi tapahtumaa (sama summa, muutaman päivän ero), merkitään mahdolliseksi kaksoiskappaleeksi. Kumpikaan ei ole valmiiksi valittuna. Valitse rivi vain, jos se on todella eri ostos.</p><h3 id="rules">Tuontisäännöt</h3><p>Kun vaihdat kategoriaa tarkistuksessa, rivi merkitään <b>Tallennetaan</b>: ensi kerralla samanlaiset rivit saavat saman kategorian. Voit katsoa ja muuttaa näitä sääntöjä ja lisätä omia kohdassa <b>Dockonomy</b> › <b>Asetukset…</b> › <b>Tuontisäännöt</b>. Muokkaa sääntöä kaksoisosoittamalla.</p><figure class="shot"><img class="" src="../../img/help/fi/set-rule-edit.webp" alt="Tuontisäännön muokkaus" width="660" height="728" decoding="async" loading="lazy"><figcaption>Jos kuvaus sisältää nämä sanat, silloin määritä tämä kategoria.</figcaption></figure><p>Sääntö sanoo: <b>Jos</b> kuvaus sisältää tietyt sanat (ja halutessasi suunta, summa tai tili täsmää), <b>Silloin</b> <b>Määritä kategoria</b>, <b>Älä tuo</b> tai kirjaa <b>Siirto tilien välillä</b>. Säännöt käydään läpi luettelon järjestyksessä; ensimmäinen osuva pätee.</p><h3 id="undo">Kumoa tuonti</h3><p>Valitse <b>Arkisto</b> › <b>Tuontihistoria…</b>. Jokainen tuonti näkyy tiedostoineen, päivämäärineen, tileineen ja tapahtumamäärineen. <b>Kumoa…</b> poistaa tuonnin tapahtumat sekä sen luomat säännöt ja kategoriat.</p><figure class="shot"><img class="" src="../../img/help/fi/imp-history.webp" alt="Tuontihistoria" width="620" height="479" decoding="async" loading="lazy"><figcaption>Jokaisen tuonnin voi kumota.</figcaption></figure><p class="note"><b>iPhonessa ja iPadissa:</b> avaa <b>Tapahtumat</b> ja valitse Lisää (…) › <b>Tuo tiliote…</b>. Tuontihistoria on <b>Asetuksissa</b>.</p>
+    <nav class="pager"><a class="prev" href="analytics.html">‹ Analytiikka</a><a href="index.html">Kaikki aiheet</a><a class="next" href="settings-sync-backup.html">Asetukset, synkronointi ja varmuuskopiot ›</a></nav>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Dockonomy. Kaikki oikeudet pidätetään.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Tuki</a>
+      <a href="../privacy.html">Tietosuojakäytäntö</a>
+      <a href="../terms.html">Käyttöehdot</a>
+      <a class="mail" href="#">Yhteystiedot</a><noscript> (ota JavaScript käyttöön nähdäksesi yhteysosoitteen)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../../help/import.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+      <a href="../../uk/help/import.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="../../sv/help/import.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+      <a href="../../no/help/import.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLnltb25va2NvZEB0cm9wcHVz').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>
