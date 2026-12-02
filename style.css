@@ -120,3 +120,5 @@ a:hover{text-decoration:underline}
 .tile p{color:var(--ink2);margin:0}
 .tile.soon{opacity:.5}
 @media (max-width:560px){.tiles{grid-template-columns:1fr}}
+.shot.handset img{width:260px;border-radius:33px;border:1px solid color-mix(in srgb,var(--ink2) 30%,transparent)}
+.shot.handset{display:inline-block;margin-right:20px;vertical-align:top}
