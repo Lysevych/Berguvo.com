@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Імпорт виписок — Довідка — Dockonomy</title>
+<meta name="description" content="Як імпортувати виписку з банку у форматі CSV чи Excel у Dockonomy, перевірити категорії, уникнути дублікатів і скасувати імпорт.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://dockonomy.com/uk/help/import.html">
+<link rel="alternate" hreflang="en" href="https://dockonomy.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/help/import.html">
+<link rel="alternate" hreflang="fi" href="https://dockonomy.com/fi/help/import.html">
+<link rel="alternate" hreflang="sv" href="https://dockonomy.com/sv/help/import.html">
+<link rel="alternate" hreflang="nb" href="https://dockonomy.com/no/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://dockonomy.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Імпорт виписок — Довідка — Dockonomy">
+<meta property="og:description" content="Як імпортувати виписку з банку у форматі CSV чи Excel у Dockonomy, перевірити категорії, уникнути дублікатів і скасувати імпорт.">
+<meta property="og:url" content="https://dockonomy.com/uk/help/import.html">
+<meta property="og:image" content="https://dockonomy.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../../img/apple-touch-icon.png" alt="" width="22" height="22">Dockonomy</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Можливості</a>
+      <a class="hide-s" href="../index.html#privacy">Приватність</a>
+      <a href="../help/index.html">Підтримка</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc help">
+  <div class="wrap">
+    <p class="crumbs small"><a href="index.html">Довідка</a> › Імпорт виписок</p>
+    <h2>Імпорт виписок</h2>
+    <p class='lead'>Замість того щоб вводити кожну операцію, можна імпортувати файл виписки з банку. Dockonomy ніколи не під’єднується до банку: файл читається лише на вашому пристрої.</p>
+    <nav class="toc" aria-label="На цій сторінці"><p class="small">На цій сторінці</p><ul><li><a href="#files">Які файли підходять</a></li><li><a href="#import">Імпортувати виписку</a></li><li><a href="#duplicates">Дублікати</a></li><li><a href="#rules">Правила імпорту</a></li><li><a href="#undo">Скасувати імпорт</a></li></ul></nav>
+    <h3 id="files">Які файли підходять</h3><p>CSV (а також TSV і TXT) та Excel (.xlsx) розміром до 20 МБ і до 20 000 рядків. Старі .xls і файли з паролем не підходять: спершу збережіть їх як .xlsx або CSV. Підходить будь-який банк: Dockonomy розпізнає поширені назви колонок українською, англійською, фінською, шведською та норвезькою, а колонки можна призначити й вручну.</p><h3 id="import">Імпортувати виписку</h3><ol><li>Завантажте виписку в інтернет-банку.</li><li>Виберіть <b>Файл</b> › <b>Імпортувати виписку…</b> (⇧⌘I) і виберіть файл.</li><li>У полі <b>Рахунок</b> виберіть рахунок, до якого належить виписка.</li><li>Перевірте колонки. Dockonomy сам знаходить <b>Дату</b>, <b>Опис</b> і <b>Суму</b> (або окремі колонки витрат і доходів); будь-яку можна змінити в меню над колонкою. Перевірте <b>Формат дати</b> і як записано <b>Суми</b>. Для CSV <b>Кодування</b> й <b>Роздільник</b> зазвичай підходять як є.<figure class="shot"><img class="" src="../../img/help/uk/imp-columns.webp" alt="Імпорт виписки: колонки" width="700" height="537" decoding="async" loading="lazy"><figcaption>Колонки виписки, формат дат і сум.</figcaption></figure></li><li>Натисніть <b>Далі</b>. На перевірці кожен рядок має запропоновану категорію і пояснення, звідки вона: <b>Як минулого разу</b>, <b>Підібрано автоматично</b>, від банку чи за правилом.<figure class="shot"><img class="" src="../../img/help/uk/imp-review.webp" alt="Імпорт виписки: перевірка" width="700" height="537" decoding="async" loading="lazy"><figcaption>Перевірте категорії. Імпортуються лише позначені рядки.</figcaption></figure></li><li>Щоб змінити категорію, клацніть її й виберіть іншу. Тут же можна створити категорію або позначити рядок як переказ на інший ваш рахунок.<figure class="shot"><img class="" src="../../img/help/uk/imp-category.webp" alt="Вибір категорії під час імпорту" width="700" height="537" decoding="async" loading="lazy"><figcaption>Меню категорій: будь-яку категорію можна змінити.</figcaption></figure></li><li>Клацніть <b>Імпорт</b> і підтвердьте. Клацніть <b>Готово</b>.<figure class="shot"><img class="" src="../../img/help/uk/imp-done.webp" alt="Імпорт завершено" width="700" height="75" decoding="async" loading="lazy"><figcaption>Скільки операцій імпортовано і скільки нових правил.</figcaption></figure></li></ol><p class="note"><b>Порада.</b> <b>Шаблон</b> (внизу ліворуч) зберігає налаштування колонок, тож наступна виписка з того самого банку не потребуватиме змін.</p><h3 id="duplicates">Дублікати</h3><p>Рядки, які ви вже імпортували, позначено <b>Уже записано</b>. Рядок, схожий на операцію, яку ви внесли вручну (та сама сума, кілька днів різниці), позначено як можливий дублікат. І ті, й інші спочатку не позначені. Позначайте рядок, лише якщо це справді інша покупка.</p><h3 id="rules">Правила імпорту</h3><p>Коли ви змінюєте категорію на перевірці, рядок позначається <b>Буде збережено</b>: наступного разу схожі рядки отримають ту саму категорію. Ці правила можна переглянути, змінити й додати власні в <b>Dockonomy</b> › <b>Параметри…</b> › <b>Правила імпорту</b>. Двічі клацніть правило, щоб змінити його.</p><figure class="shot"><img class="" src="../../img/help/uk/set-rule-edit.webp" alt="Редагування правила імпорту" width="660" height="728" decoding="async" loading="lazy"><figcaption>Якщо опис містить ці слова, тоді призначити цю категорію.</figcaption></figure><p>Правило каже: <b>Якщо</b> опис містить певні слова (і, за бажанням, збігаються напрямок, сума чи рахунок), <b>Тоді</b> <b>Призначити категорію</b>, <b>Не імпортувати</b> або записати <b>Переказ між рахунками</b>. Правила перевіряються за порядком у списку, спрацьовує перше, що підходить.</p><h3 id="undo">Скасувати імпорт</h3><p>Виберіть <b>Файл</b> › <b>Історія імпортів…</b>. Тут кожен імпорт із файлом, датою, рахунком і кількістю операцій. Клацніть <b>Скасувати…</b>, щоб прибрати операції цього імпорту, а також створені ним правила й категорії.</p><figure class="shot"><img class="" src="../../img/help/uk/imp-history.webp" alt="Історія імпортів" width="620" height="479" decoding="async" loading="lazy"><figcaption>Будь-який імпорт можна скасувати.</figcaption></figure><p class="note"><b>На iPhone та iPad:</b> відкрийте <b>Операції</b> й виберіть «Ще» (…) › <b>Імпортувати виписку…</b>. Історія імпортів — у <b>Параметрах</b>.</p>
+    <nav class="pager"><a class="prev" href="analytics.html">‹ Аналітика</a><a href="index.html">Усі теми</a><a class="next" href="settings-sync-backup.html">Параметри, синхронізація й резервні копії ›</a></nav>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Dockonomy. Усі права захищено.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Підтримка</a>
+      <a href="../privacy.html">Політика конфіденційності</a>
+      <a href="../terms.html">Умови використання</a>
+      <a class="mail" href="#">Контакти</a><noscript> (увімкніть JavaScript, щоб побачити контактну адресу)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../../help/import.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+      <a href="../../fi/help/import.html" hreflang="fi" lang="fi" onclick="try{localStorage.setItem('lang','fi')}catch(e){}">Suomi</a>
+      <a href="../../sv/help/import.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+      <a href="../../no/help/import.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLnltb25va2NvZEB0cm9wcHVz').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>

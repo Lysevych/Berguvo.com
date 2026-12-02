@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){try{if(localStorage.getItem('lang'))return}catch(e){}
+var m={uk:'uk',fi:'fi',sv:'sv',nb:'no',nn:'no',no:'no'},l=navigator.languages||[navigator.language||''];
+for(var i=0;i<l.length;i++){var c=(l[i]||'').toLowerCase().split('-')[0];if(c==='en')return;
+if(m[c]){location.replace('../'+m[c]+'/help/'+location.pathname.split('/').pop()+location.hash);return}}})();</script>
+<title>Settings, sync and backup — Help — Dockonomy</title>
+<meta name="description" content="Dockonomy settings: reporting currency and formats, iCloud sync between Mac, iPhone and iPad, backups and Trash.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://dockonomy.com/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="en" href="https://dockonomy.com/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="fi" href="https://dockonomy.com/fi/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="sv" href="https://dockonomy.com/sv/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="nb" href="https://dockonomy.com/no/help/settings-sync-backup.html">
+<link rel="alternate" hreflang="x-default" href="https://dockonomy.com/help/settings-sync-backup.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Settings, sync and backup — Help — Dockonomy">
+<meta property="og:description" content="Dockonomy settings: reporting currency and formats, iCloud sync between Mac, iPhone and iPad, backups and Trash.">
+<meta property="og:url" content="https://dockonomy.com/help/settings-sync-backup.html">
+<meta property="og:image" content="https://dockonomy.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../img/apple-touch-icon.png" alt="" width="22" height="22">Dockonomy</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Features</a>
+      <a class="hide-s" href="../index.html#privacy">Privacy</a>
+      <a href="../help/index.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc help">
+  <div class="wrap">
+    <p class="crumbs small"><a href="index.html">Help</a> › Settings, sync and backup</p>
+    <h2>Settings, sync and backup</h2>
+    <p class='lead'>On Mac, choose <b>Dockonomy</b> › <b>Settings…</b> (⌘,). On iPhone and iPad, open <b>Settings</b> in the tab bar (or under <b>More</b>).</p>
+    <nav class="toc" aria-label="On this page"><p class="small">On this page</p><ul><li><a href="#formats">Formats</a></li><li><a href="#sync">iCloud sync</a></li><li><a href="#backup">Backup and restore</a></li><li><a href="#rules">Import Rules</a></li><li><a href="#trash">Trash</a></li><li><a href="#order">Order of sections</a></li></ul></nav>
+    <h3 id="formats">Formats</h3><p><b>Reporting currency</b>: the currency of totals, Overview and Analytics. <b>Numbers and dates</b>: the decimal and thousands separator, where the currency symbol goes, the date and time format. <b>Use macOS settings</b> takes them from your Mac again. The example at the bottom shows the result.</p><figure class="shot"><img class="" src="../img/help/en/set-formats.webp" alt="Settings: Formats" width="660" height="728" decoding="async" loading="lazy"><figcaption>Formats: reporting currency, numbers and dates.</figcaption></figure><h3 id="sync">iCloud sync</h3><p>Dockonomy keeps your Mac, iPhone and iPad in sync through your own private iCloud. Sign in to iCloud with the same Apple Account on every device, and make sure iCloud is on for Dockonomy and your iCloud storage isn’t full.</p><p>The <b>Sync</b> tab shows the <b>Status</b> (<b>Working</b>, <b>Needs Attention</b> or <b>Not Working</b>, with an explanation), when data was last <b>Sent to iCloud</b> and <b>Received from iCloud</b>, and whether the <b>iCloud Account</b> is signed in. Click the refresh button to check again.</p><figure class="shot"><img class="" src="../img/help/en/set-sync.webp" alt="Settings: Sync" width="660" height="500" decoding="async" loading="lazy"><figcaption>iCloud sync and backup. (Shown with demo data, which never syncs.)</figcaption></figure><p><b>If data doesn’t appear on another device:</b></p><ol><li>Check that both devices are online and signed in with the same Apple Account.</li><li>Open Dockonomy on the device where you made the changes, then on the other one.</li><li>Follow the explanation under <b>Status</b> on both devices.</li><li>Wait a few minutes: when iCloud is busy, Dockonomy tries again by itself.</li></ol><h3 id="backup">Backup and restore</h3><p>Under <b>Backup</b> on the Sync tab:</p><ul><li><b>Export Backup…</b> saves all accounts, transactions, payments, debts, categories, import rules and settings in one file.</li><li><b>Restore from Backup…</b> replaces your data with the backup. Anything that isn’t in the backup goes to Trash, so you can still get it back.</li></ul><p>The backup is a plain JSON file and isn’t encrypted: anyone with the file can read your finances. Keep it somewhere safe, outside iCloud, for example on your Mac or a drive.</p><h3 id="rules">Import Rules</h3><p>The rules Dockonomy uses for statement imports. See <a href="import.html#rules">Import rules</a>.</p><figure class="shot"><img class="" src="../img/help/en/set-rules.webp" alt="Settings: Import Rules" width="660" height="728" decoding="async" loading="lazy"><figcaption>Import rules, checked from the top down.</figcaption></figure><h3 id="trash">Trash</h3><p>Deleted transactions, accounts, payments, debts, loans and categories stay in <b>Trash</b> for 30 days. Click <b>Trash</b> in the sidebar: each item shows when it was deleted and how many days are left. Right-click an item and choose <b>Restore</b>, or <b>Delete Permanently…</b> to remove it now. The button at the top right empties the whole Trash; that can’t be undone.</p><figure class="shot"><img class="" src="../img/help/en/tx-trash.webp" alt="Trash" width="615" height="210" decoding="async" loading="lazy"><figcaption>Restore or delete permanently.</figcaption></figure><h3 id="order">Order of sections</h3><p>On Mac, drag sections in the sidebar to change their order. On iPhone and iPad, open <b>Settings</b> › <b>Section Order</b>: the first four sections are in the tab bar and the rest are under <b>More</b>.</p><figure class="shot handset"><img class="" src="../img/help/en/ph-settings.webp" alt="Dockonomy on iPhone" width="260" height="562" decoding="async" loading="lazy"></figure><figure class="shot handset"><img class="" src="../img/help/en/ph-sectionorder.webp" alt="Dockonomy on iPhone" width="260" height="562" decoding="async" loading="lazy"></figure>
+    <nav class="pager"><a class="prev" href="import.html">‹ Importing statements</a><a href="index.html">All topics</a><a class="next" href="subscription-faq.html">Subscription and FAQ ›</a></nav>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Dockonomy. All rights reserved.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Support</a>
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a class="mail" href="#">Contact</a><noscript> (enable JavaScript to see the contact address)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../uk/help/settings-sync-backup.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="../fi/help/settings-sync-backup.html" hreflang="fi" lang="fi" onclick="try{localStorage.setItem('lang','fi')}catch(e){}">Suomi</a>
+      <a href="../sv/help/settings-sync-backup.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+      <a href="../no/help/settings-sync-backup.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLnltb25va2NvZEB0cm9wcHVz').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>

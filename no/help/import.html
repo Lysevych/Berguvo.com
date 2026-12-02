@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Importere kontoutskrifter — Hjelp — Dockonomy</title>
+<meta name="description" content="Slik importerer du en kontoutskrift i CSV- eller Excel-format til Dockonomy, går gjennom kategorier, unngår duplikater og angrer en import.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://dockonomy.com/no/help/import.html">
+<link rel="alternate" hreflang="en" href="https://dockonomy.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://dockonomy.com/uk/help/import.html">
+<link rel="alternate" hreflang="fi" href="https://dockonomy.com/fi/help/import.html">
+<link rel="alternate" hreflang="sv" href="https://dockonomy.com/sv/help/import.html">
+<link rel="alternate" hreflang="nb" href="https://dockonomy.com/no/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://dockonomy.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Importere kontoutskrifter — Hjelp — Dockonomy">
+<meta property="og:description" content="Slik importerer du en kontoutskrift i CSV- eller Excel-format til Dockonomy, går gjennom kategorier, unngår duplikater og angrer en import.">
+<meta property="og:url" content="https://dockonomy.com/no/help/import.html">
+<meta property="og:image" content="https://dockonomy.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../../img/apple-touch-icon.png" alt="" width="22" height="22">Dockonomy</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Funksjoner</a>
+      <a class="hide-s" href="../index.html#privacy">Personvern</a>
+      <a href="../help/index.html">Brukerstøtte</a>
+    </nav>
+  </div>
+</header>
+
+<main class="doc help">
+  <div class="wrap">
+    <p class="crumbs small"><a href="index.html">Hjelp</a> › Importere kontoutskrifter</p>
+    <h2>Importere kontoutskrifter</h2>
+    <p class='lead'>I stedet for å skrive inn hver transaksjon kan du importere kontoutskriftsfilen fra banken. Dockonomy kobler seg aldri til banken: filen leses bare på enheten din.</p>
+    <nav class="toc" aria-label="På denne siden"><p class="small">På denne siden</p><ul><li><a href="#files">Hvilke filer fungerer</a></li><li><a href="#import">Importer en kontoutskrift</a></li><li><a href="#duplicates">Duplikater</a></li><li><a href="#rules">Importregler</a></li><li><a href="#undo">Angre en import</a></li></ul></nav>
+    <h3 id="files">Hvilke filer fungerer</h3><p>CSV (også TSV og TXT) og Excel (.xlsx), opptil 20 MB og 20 000 rader. Eldre .xls-filer og passordbeskyttede filer fungerer ikke: lagre dem først som .xlsx eller CSV. Alle banker fungerer: Dockonomy kjenner igjen vanlige kolonnenavn på norsk, svensk, finsk, engelsk og ukrainsk, og du kan selv angi kolonnene.</p><h3 id="import">Importer en kontoutskrift</h3><ol><li>Last ned kontoutskriften fra nettbanken.</li><li>Velg <b>Arkiv</b> › <b>Importer kontoutskrift…</b> (⇧⌘I) og velg filen.</li><li>Velg kontoen kontoutskriften hører til, under <b>Konto</b>.</li><li>Kontroller kolonnene. Dockonomy finner dato, beskrivelse og beløp (eller egne kolonner for utgifter og inntekter) selv; endre en kolonne i menyen over den. Kontroller <b>Datoformat</b> og <b>Beløp</b>. For CSV-filer er <b>Tegnkoding</b> og <b>Skilletegn</b> vanligvis allerede riktige.<figure class="shot"><img class="" src="../../img/help/no/imp-columns.webp" alt="Importer kontoutskrift: kolonner" width="700" height="537" decoding="async" loading="lazy"><figcaption>Kolonnene i kontoutskriften og hvordan datoer og beløp skrives.</figcaption></figure></li><li>Klikk på <b>Neste</b>. I gjennomgangen har hver rad en foreslått kategori og hvor den kommer fra: <b>Samme som sist</b>, <b>Matchet automatisk</b>, fra banken eller etter en regel.<figure class="shot"><img class="" src="../../img/help/no/imp-review.webp" alt="Importer kontoutskrift: gjennomgang" width="700" height="537" decoding="async" loading="lazy"><figcaption>Gå gjennom kategoriene. Bare valgte rader importeres.</figcaption></figure></li><li>Klikk på en kategori for å velge en annen. Her kan du også opprette en kategori eller merke raden som en overføring til en annen av kontoene dine.<figure class="shot"><img class="" src="../../img/help/no/imp-category.webp" alt="Velge kategori ved import" width="700" height="537" decoding="async" loading="lazy"><figcaption>Kategorimenyen: alle kategorier kan endres.</figcaption></figure></li><li>Klikk på importknappen og bekreft. Klikk på <b>Ferdig</b>.<figure class="shot"><img class="" src="../../img/help/no/imp-done.webp" alt="Importen er ferdig" width="700" height="75" decoding="async" loading="lazy"><figcaption>Hvor mange transaksjoner som ble importert.</figcaption></figure></li></ol><p class="note"><b>Tips:</b> <b>Mal</b> (nede til venstre) lagrer kolonneoppsettet, så neste kontoutskrift fra samme bank ikke trenger endringer.</p><h3 id="duplicates">Duplikater</h3><p>Rader du har importert før, merkes <b>Allerede registrert</b>. En rad som ligner en transaksjon du har lagt inn selv (samme beløp, noen dagers forskjell), merkes som mulig duplikat. Begge er ikke valgt i utgangspunktet. Velg en rad bare hvis det virkelig er et annet kjøp.</p><h3 id="rules">Importregler</h3><p>Når du endrer en kategori i gjennomgangen, merkes raden <b>Lagres</b>: neste gang får lignende rader samme kategori. Du kan se og endre reglene og legge til egne i <b>Dockonomy</b> › <b>Innstillinger…</b> › <b>Importregler</b>. Dobbeltklikk på en regel for å redigere den.</p><figure class="shot"><img class="" src="../../img/help/no/set-rule-edit.webp" alt="Rediger en importregel" width="660" height="728" decoding="async" loading="lazy"><figcaption>Hvis beskrivelsen inneholder disse ordene, tildel da denne kategorien.</figcaption></figure><p>En regel sier: <b>Hvis</b> beskrivelsen inneholder bestemte ord (og eventuelt retning, beløp eller konto stemmer), <b>Da</b> <b>Tildel kategori</b>, <b>Ikke importer</b> eller registrer en <b>Overføring mellom kontoer</b>. Reglene sjekkes i listens rekkefølge; den første som passer, gjelder.</p><h3 id="undo">Angre en import</h3><p>Velg <b>Arkiv</b> › <b>Importlogg…</b>. Hver import vises med fil, dato, konto og antall transaksjoner. <b>Angre…</b> fjerner importens transaksjoner og reglene og kategoriene den opprettet.</p><figure class="shot"><img class="" src="../../img/help/no/imp-history.webp" alt="Importlogg" width="620" height="479" decoding="async" loading="lazy"><figcaption>Alle importer kan angres.</figcaption></figure><p class="note"><b>På iPhone og iPad:</b> åpne <b>Transaksjoner</b> og velg Mer (…) › <b>Importer kontoutskrift…</b>. Importloggen ligger i <b>Innstillinger</b>.</p>
+    <nav class="pager"><a class="prev" href="analytics.html">‹ Analyse</a><a href="index.html">Alle emner</a><a class="next" href="settings-sync-backup.html">Innstillinger, synkronisering og sikkerhetskopi ›</a></nav>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Dockonomy. Alle rettigheter forbeholdt.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Brukerstøtte</a>
+      <a href="../privacy.html">Personvernerklæring</a>
+      <a href="../terms.html">Bruksvilkår</a>
+      <a class="mail" href="#">Kontakt</a><noscript> (slå på JavaScript for å se kontaktadressen)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../../help/import.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+      <a href="../../uk/help/import.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="../../fi/help/import.html" hreflang="fi" lang="fi" onclick="try{localStorage.setItem('lang','fi')}catch(e){}">Suomi</a>
+      <a href="../../sv/help/import.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLnltb25va2NvZEB0cm9wcHVz').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>

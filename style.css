@@ -90,3 +90,35 @@ a:hover{text-decoration:underline}
   .foot-in{flex-direction:column}
   .foot-langs{justify-content:flex-start}
 }
+
+/* support */
+.support h3{scroll-margin-top:64px}
+.doc ol,.doc ul{margin:0 0 12px;padding-left:1.3em}
+.doc li{margin-bottom:6px}
+.doc h4{font-size:var(--m);font-weight:600;margin:24px 0 4px}
+.toc{margin:28px 0 8px}
+.toc .small{margin:0 0 8px}
+.toc ul{list-style:none;padding:0;columns:2;column-gap:32px}
+.toc li{break-inside:avoid}
+@media (max-width:560px){.toc ul{columns:1}}
+
+/* help guide */
+.help .crumbs{margin:0 0 10px}
+.help .crumbs a{color:var(--ink2)}
+.help h2+.small,.help .lead{margin-top:16px}
+.help .lead{color:var(--ink2)}
+.help h3{scroll-margin-top:64px}
+.shot{margin:20px 0 28px}
+.shot img{border-radius:10px;border:1px solid color-mix(in srgb,var(--ink2) 30%,transparent)}
+.shot figcaption{font-size:var(--s);color:var(--ink2);margin-top:8px}
+.note{border-left:3px solid color-mix(in srgb,var(--ink2) 40%,transparent);padding:2px 0 2px 14px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:64px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--ink2) 25%,transparent);font-size:var(--s)}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.tile{display:block;padding:20px 22px;border-radius:14px;background:var(--bg2);color:var(--ink)}
+.tile:hover{text-decoration:none}
+.tile h3{margin:0 0 6px}
+.tile p{color:var(--ink2);margin:0}
+.tile.soon{opacity:.5}
+@media (max-width:560px){.tiles{grid-template-columns:1fr}}
+.shot.handset img{width:260px;border-radius:33px;border:1px solid color-mix(in srgb,var(--ink2) 30%,transparent)}
+.shot.handset{display:inline-block;margin-right:20px;vertical-align:top}
