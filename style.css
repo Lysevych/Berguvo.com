@@ -1,4 +1,4 @@
-/* Dockonomy — 2 text sizes in page content (title, text); header and footer use the small size. 2 text colours, 1 link colour */
+/* Berguvo — 2 text sizes in page content (title, text); header and footer use the small size. 2 text colours, 1 link colour */
 :root{
   --bg:#ffffff; --bg2:#f5f5f7; --ink:#1d1d1f; --ink2:#86868b; --link:#0066cc;
   --l:clamp(34px,5vw,56px); --m:19px; --s:13px;

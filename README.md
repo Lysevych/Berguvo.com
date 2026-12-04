@@ -1,3 +1,3 @@
-# dockonomy.com
+# berguvo.com
 
-Landing page and privacy policy for the Dockonomy app (English and Ukrainian). Plain static HTML served by GitHub Pages.
+Landing page and privacy policy for the Berguvo app (English and Ukrainian). Plain static HTML served by GitHub Pages.
