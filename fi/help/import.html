@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tiliotteiden tuonti — Ohje — Berguvo</title>
+<meta name="description" content="CSV- tai Excel-tiliotteen tuonti Berguvoon, kategorioiden tarkistus, kaksoiskappaleet ja tuonnin kumoaminen.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://berguvo.com/fi/help/import.html">
+<link rel="alternate" hreflang="en" href="https://berguvo.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://berguvo.com/uk/help/import.html">
+<link rel="alternate" hreflang="fi" href="https://berguvo.com/fi/help/import.html">
+<link rel="alternate" hreflang="sv" href="https://berguvo.com/sv/help/import.html">
+<link rel="alternate" hreflang="nb" href="https://berguvo.com/no/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://berguvo.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tiliotteiden tuonti — Ohje — Berguvo">
+<meta property="og:description" content="CSV- tai Excel-tiliotteen tuonti Berguvoon, kategorioiden tarkistus, kaksoiskappaleet ja tuonnin kumoaminen.">
+<meta property="og:url" content="https://berguvo.com/fi/help/import.html">
+<meta property="og:image" content="https://berguvo.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../../img/apple-touch-icon.png" alt="" width="22" height="22">Berguvo</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Ominaisuudet</a>
+      <a class="hide-s" href="../index.html#privacy">Yksityisyys</a>
+      <a href="../help/index.html">Tuki</a>
+    </nav>
+  </div>
+</header>
+
+<main class="help">
+  <div class="wrap help-in">
+    <nav class="side" aria-label="Berguvo-ohje"><p class="toc-h"><a href="index.html">Berguvo-ohje</a></p><ul><li><a href="getting-started.html">Aloitus</a></li><li><a href="accounts.html">Tilit</a></li><li><a href="transactions.html">Tapahtumat</a></li><li><a href="categories.html">Kategoriat</a></li><li><a href="payments.html">Maksut</a></li><li><a href="debts-loans.html">Velat ja lainat</a></li><li><a href="overview.html">Yleiskatsaus</a></li><li><a href="analytics.html">Analytiikka</a></li><li class="on"><a href="import.html" aria-current="page">Tiliotteiden tuonti</a><ul><li><a href="#files">Mitkä tiedostot käyvät</a></li><li><a href="#import">Tuo tiliote</a></li><li><a href="#duplicates">Kaksoiskappaleet</a></li><li><a href="#rules">Tuontisäännöt</a></li><li><a href="#undo">Kumoa tuonti</a></li></ul></li><li><a href="settings-sync-backup.html">Asetukset, synkronointi ja varmuuskopiot</a></li><li><a href="subscription-faq.html">Tilaus ja usein kysyttyä</a></li></ul></nav>
+    <article class="topic">
+      <p class="crumbs small"><a href="index.html">Berguvo-ohje</a> › Tiliotteiden tuonti</p>
+      <details class="contents"><summary>Sisällys</summary><nav aria-label="Sisällys"><p class="toc-h"><a href="index.html">Berguvo-ohje</a></p><ul><li><a href="getting-started.html">Aloitus</a></li><li><a href="accounts.html">Tilit</a></li><li><a href="transactions.html">Tapahtumat</a></li><li><a href="categories.html">Kategoriat</a></li><li><a href="payments.html">Maksut</a></li><li><a href="debts-loans.html">Velat ja lainat</a></li><li><a href="overview.html">Yleiskatsaus</a></li><li><a href="analytics.html">Analytiikka</a></li><li class="on"><a href="import.html" aria-current="page">Tiliotteiden tuonti</a><ul><li><a href="#files">Mitkä tiedostot käyvät</a></li><li><a href="#import">Tuo tiliote</a></li><li><a href="#duplicates">Kaksoiskappaleet</a></li><li><a href="#rules">Tuontisäännöt</a></li><li><a href="#undo">Kumoa tuonti</a></li></ul></li><li><a href="settings-sync-backup.html">Asetukset, synkronointi ja varmuuskopiot</a></li><li><a href="subscription-faq.html">Tilaus ja usein kysyttyä</a></li></ul></nav></details>
+      <h1>Tiliotteiden tuonti</h1>
+      <p class='lead'>Jokaista tapahtumaa ei tarvitse kirjoittaa: voit tuoda pankin antaman tiliotetiedoston. Berguvo ei koskaan muodosta yhteyttä pankkiin: tiedosto luetaan vain laitteellasi.</p>
+      <section><h2 id="files">Mitkä tiedostot käyvät</h2><p>CSV (myös TSV ja TXT) ja Excel (.xlsx), enintään 20 Mt ja 20 000 riviä. Vanhat .xls-tiedostot ja salasanalla suojatut tiedostot eivät käy: tallenna ne ensin .xlsx- tai CSV-muotoon. Mikä tahansa pankki käy: Berguvo tunnistaa yleiset sarakkeiden nimet suomeksi, ruotsiksi, norjaksi, englanniksi ja ukrainaksi, ja sarakkeet voi määrittää itse.</p></section><section><h2 id="import">Tuo tiliote</h2><ol><li>Lataa tiliote verkkopankista.</li><li>Valitse <b>Arkisto</b> › <b>Tuo tiliote…</b> (⇧⌘I) ja valitse tiedosto.</li><li>Valitse kohdassa <b>Tili</b> tili, johon tiliote kuuluu.</li><li>Tarkista sarakkeet. Berguvo löytää päivämäärän, kuvauksen ja summan (tai erilliset meno- ja tulosarakkeet) itse; voit vaihtaa minkä tahansa sarakkeen yläpuolella olevasta valikosta. Tarkista <b>Päivämäärän muoto</b> ja <b>Summat</b>. CSV-tiedostoissa <b>Merkistökoodaus</b> ja <b>Erotin</b> ovat yleensä valmiiksi oikein.<figure class="shot"><img class="" src="../../img/help/fi/imp-columns.webp" alt="Tuo tiliote: sarakkeet" width="660" height="504" decoding="async" loading="lazy"><figcaption>Tiliotteen sarakkeet sekä päivämäärien ja summien muoto.</figcaption></figure></li><li>Valitse <b>Seuraava</b>. Tarkistuksessa jokaisella rivillä on ehdotettu kategoria ja sen lähde: <b>Sama kuin viimeksi</b>, <b>Täsmätty automaattisesti</b>, pankilta tai säännön perusteella.<figure class="shot"><img class="" src="../../img/help/fi/imp-review.webp" alt="Tuo tiliote: tarkistus" width="660" height="504" decoding="async" loading="lazy"><figcaption>Tarkista kategoriat. Vain valitut rivit tuodaan.</figcaption></figure></li><li>Vaihda kategoria osoittamalla sitä ja valitsemalla toinen. Täällä voi myös luoda kategorian tai merkitä rivin siirroksi toiselle omalle tilille.<figure class="shot"><img class="" src="../../img/help/fi/imp-category.webp" alt="Kategorian valinta tuonnissa" width="660" height="592" decoding="async" loading="lazy"><figcaption>Kategoriavalikko: minkä tahansa kategorian voi vaihtaa.</figcaption></figure></li><li>Valitse tuontipainike ja vahvista. Valitse lopuksi <b>Valmis</b>.<figure class="shot"><img class="" src="../../img/help/fi/imp-done.webp" alt="Tuonti valmis" width="660" height="71" decoding="async" loading="lazy"><figcaption>Montako tapahtumaa tuotiin.</figcaption></figure></li></ol><p class="note"><span class="note-l">Vinkki:</span> <b>Pohja</b> (vasemmassa alakulmassa) tallentaa sarakeasetukset, jolloin saman pankin seuraava tiliote ei vaadi muutoksia.</p></section><section><h2 id="duplicates">Kaksoiskappaleet</h2><p>Aiemmin tuodut rivit on merkitty <b>Jo kirjattu</b>. Rivi, joka muistuttaa itse kirjaamaasi tapahtumaa (sama summa, muutaman päivän ero), merkitään mahdolliseksi kaksoiskappaleeksi. Kumpikaan ei ole valmiiksi valittuna. Valitse rivi vain, jos se on todella eri ostos.</p></section><section><h2 id="rules">Tuontisäännöt</h2><p>Kun vaihdat kategoriaa tarkistuksessa, rivi merkitään <b>Tallennetaan</b>: ensi kerralla samanlaiset rivit saavat saman kategorian. Voit katsoa ja muuttaa näitä sääntöjä ja lisätä omia kohdassa <b>Berguvo</b> › <b>Asetukset…</b> › <b>Tuontisäännöt</b>. Muokkaa sääntöä kaksoisosoittamalla.</p><figure class="shot"><img class="" src="../../img/help/fi/set-rule-edit.webp" alt="Tuontisäännön muokkaus" width="360" height="389" decoding="async" loading="lazy"><figcaption>Jos kuvaus sisältää nämä sanat, silloin määritä tämä kategoria.</figcaption></figure><p>Sääntö sanoo: <b>Jos</b> kuvaus sisältää tietyt sanat (ja halutessasi suunta, summa tai tili täsmää), <b>Silloin</b> <b>Määritä kategoria</b>, <b>Älä tuo</b> tai kirjaa <b>Siirto tilien välillä</b>. Säännöt käydään läpi luettelon järjestyksessä; ensimmäinen osuva pätee.</p></section><section><h2 id="undo">Kumoa tuonti</h2><p>Valitse <b>Arkisto</b> › <b>Tuontihistoria…</b>. Jokainen tuonti näkyy tiedostoineen, päivämäärineen, tileineen ja tapahtumamäärineen. <b>Kumoa…</b> poistaa tuonnin tapahtumat sekä sen luomat säännöt ja kategoriat.</p><figure class="shot"><img class="" src="../../img/help/fi/imp-history.webp" alt="Tuontihistoria" width="465" height="359" decoding="async" loading="lazy"><figcaption>Jokaisen tuonnin voi kumota.</figcaption></figure><p class="note"><span class="note-l">iPhonessa ja iPadissa:</span> avaa <b>Tapahtumat</b> ja valitse Lisää (…) › <b>Tuo tiliote…</b>. Tuontihistoria on <b>Asetuksissa</b>.</p></section>
+      <nav class="pager" aria-label="Edellinen / Seuraava"><a class="prev" href="analytics.html"><span class="small">Edellinen</span>Analytiikka</a><a class="next" href="settings-sync-backup.html"><span class="small">Seuraava</span>Asetukset, synkronointi ja varmuuskopiot</a></nav>
+    </article>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Berguvo. Kaikki oikeudet pidätetään.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Tuki</a>
+      <a href="../privacy.html">Tietosuojakäytäntö</a>
+      <a href="../terms.html">Käyttöehdot</a>
+      <a class="mail" href="#">Yhteystiedot</a><noscript> (ota JavaScript käyttöön nähdäksesi yhteysosoitteen)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../../help/import.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+      <a href="../../uk/help/import.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="../../sv/help/import.html" hreflang="sv" lang="sv" onclick="try{localStorage.setItem('lang','sv')}catch(e){}">Svenska</a>
+      <a href="../../no/help/import.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLm92dWdyZWJAdHJvcHB1cw==').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>

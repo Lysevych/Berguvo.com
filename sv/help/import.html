@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Importera kontoutdrag — Hjälp — Berguvo</title>
+<meta name="description" content="Så importerar du ett kontoutdrag i CSV- eller Excel-format till Berguvo, granskar kategorier, undviker dubbletter och ångrar en import.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://berguvo.com/sv/help/import.html">
+<link rel="alternate" hreflang="en" href="https://berguvo.com/help/import.html">
+<link rel="alternate" hreflang="uk" href="https://berguvo.com/uk/help/import.html">
+<link rel="alternate" hreflang="fi" href="https://berguvo.com/fi/help/import.html">
+<link rel="alternate" hreflang="sv" href="https://berguvo.com/sv/help/import.html">
+<link rel="alternate" hreflang="nb" href="https://berguvo.com/no/help/import.html">
+<link rel="alternate" hreflang="x-default" href="https://berguvo.com/help/import.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Importera kontoutdrag — Hjälp — Berguvo">
+<meta property="og:description" content="Så importerar du ett kontoutdrag i CSV- eller Excel-format till Berguvo, granskar kategorier, undviker dubbletter och ångrar en import.">
+<meta property="og:url" content="https://berguvo.com/sv/help/import.html">
+<meta property="og:image" content="https://berguvo.com/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../img/favicon-16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html"><img src="../../img/apple-touch-icon.png" alt="" width="22" height="22">Berguvo</a>
+    <nav>
+      <a class="hide-s" href="../index.html#features">Funktioner</a>
+      <a class="hide-s" href="../index.html#privacy">Integritet</a>
+      <a href="../help/index.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main class="help">
+  <div class="wrap help-in">
+    <nav class="side" aria-label="Berguvo Hjälp"><p class="toc-h"><a href="index.html">Berguvo Hjälp</a></p><ul><li><a href="getting-started.html">Komma igång</a></li><li><a href="accounts.html">Konton</a></li><li><a href="transactions.html">Transaktioner</a></li><li><a href="categories.html">Kategorier</a></li><li><a href="payments.html">Betalningar</a></li><li><a href="debts-loans.html">Skulder och lån</a></li><li><a href="overview.html">Översikt</a></li><li><a href="analytics.html">Analys</a></li><li class="on"><a href="import.html" aria-current="page">Importera kontoutdrag</a><ul><li><a href="#files">Vilka filer fungerar</a></li><li><a href="#import">Importera ett kontoutdrag</a></li><li><a href="#duplicates">Dubbletter</a></li><li><a href="#rules">Importregler</a></li><li><a href="#undo">Ångra en import</a></li></ul></li><li><a href="settings-sync-backup.html">Inställningar, synkronisering och säkerhetskopior</a></li><li><a href="subscription-faq.html">Prenumeration och vanliga frågor</a></li></ul></nav>
+    <article class="topic">
+      <p class="crumbs small"><a href="index.html">Berguvo Hjälp</a> › Importera kontoutdrag</p>
+      <details class="contents"><summary>Innehåll</summary><nav aria-label="Innehåll"><p class="toc-h"><a href="index.html">Berguvo Hjälp</a></p><ul><li><a href="getting-started.html">Komma igång</a></li><li><a href="accounts.html">Konton</a></li><li><a href="transactions.html">Transaktioner</a></li><li><a href="categories.html">Kategorier</a></li><li><a href="payments.html">Betalningar</a></li><li><a href="debts-loans.html">Skulder och lån</a></li><li><a href="overview.html">Översikt</a></li><li><a href="analytics.html">Analys</a></li><li class="on"><a href="import.html" aria-current="page">Importera kontoutdrag</a><ul><li><a href="#files">Vilka filer fungerar</a></li><li><a href="#import">Importera ett kontoutdrag</a></li><li><a href="#duplicates">Dubbletter</a></li><li><a href="#rules">Importregler</a></li><li><a href="#undo">Ångra en import</a></li></ul></li><li><a href="settings-sync-backup.html">Inställningar, synkronisering och säkerhetskopior</a></li><li><a href="subscription-faq.html">Prenumeration och vanliga frågor</a></li></ul></nav></details>
+      <h1>Importera kontoutdrag</h1>
+      <p class='lead'>I stället för att skriva in varje transaktion kan du importera kontoutdragsfilen från banken. Berguvo ansluter aldrig till banken: filen läses bara på din enhet.</p>
+      <section><h2 id="files">Vilka filer fungerar</h2><p>CSV (även TSV och TXT) och Excel (.xlsx), upp till 20 MB och 20 000 rader. Äldre .xls-filer och lösenordsskyddade filer fungerar inte: spara dem först som .xlsx eller CSV. Alla banker fungerar: Berguvo känner igen vanliga kolumnnamn på svenska, finska, norska, engelska och ukrainska, och du kan själv ange kolumnerna.</p></section><section><h2 id="import">Importera ett kontoutdrag</h2><ol><li>Hämta kontoutdraget från internetbanken.</li><li>Välj <b>Arkiv</b> › <b>Importera kontoutdrag…</b> (⇧⌘I) och välj filen.</li><li>Välj kontot som kontoutdraget hör till under <b>Konto</b>.</li><li>Kontrollera kolumnerna. Berguvo hittar datum, beskrivning och belopp (eller separata kolumner för utgifter och inkomster) själv; ändra en kolumn i menyn ovanför den. Kontrollera <b>Datumformat</b> och <b>Belopp</b>. För CSV-filer brukar <b>Teckenkodning</b> och <b>Avgränsare</b> redan vara rätt.<figure class="shot"><img class="" src="../../img/help/sv/imp-columns.webp" alt="Importera kontoutdrag: kolumner" width="660" height="504" decoding="async" loading="lazy"><figcaption>Kontoutdragets kolumner och hur datum och belopp skrivs.</figcaption></figure></li><li>Klicka på <b>Nästa</b>. I granskningen har varje rad en föreslagen kategori och var den kommer ifrån: <b>Samma som förra gången</b>, <b>Matchad automatiskt</b>, från banken eller enligt en regel.<figure class="shot"><img class="" src="../../img/help/sv/imp-review.webp" alt="Importera kontoutdrag: granskning" width="660" height="504" decoding="async" loading="lazy"><figcaption>Granska kategorierna. Endast markerade rader importeras.</figcaption></figure></li><li>Klicka på en kategori för att välja en annan. Här kan du också skapa en kategori eller markera raden som en överföring till ett annat av dina konton.<figure class="shot"><img class="" src="../../img/help/sv/imp-category.webp" alt="Välja kategori vid import" width="660" height="592" decoding="async" loading="lazy"><figcaption>Kategorimenyn: alla kategorier kan ändras.</figcaption></figure></li><li>Klicka på importknappen och bekräfta. Klicka på <b>Klar</b>.<figure class="shot"><img class="" src="../../img/help/sv/imp-done.webp" alt="Importen klar" width="660" height="71" decoding="async" loading="lazy"><figcaption>Hur många transaktioner som importerades.</figcaption></figure></li></ol><p class="note"><span class="note-l">Tips:</span> <b>Mall</b> (nere till vänster) sparar kolumninställningarna, så att nästa kontoutdrag från samma bank inte behöver ändras.</p></section><section><h2 id="duplicates">Dubbletter</h2><p>Rader du har importerat förut markeras <b>Redan registrerad</b>. En rad som liknar en transaktion du har lagt in själv (samma belopp, några dagars skillnad) markeras som möjlig dubblett. Båda är avmarkerade från början. Markera en rad bara om det verkligen är ett annat köp.</p></section><section><h2 id="rules">Importregler</h2><p>När du ändrar en kategori i granskningen markeras raden <b>Sparas</b>: nästa gång får liknande rader samma kategori. Du kan se och ändra reglerna och lägga till egna i <b>Berguvo</b> › <b>Inställningar…</b> › <b>Importregler</b>. Dubbelklicka på en regel för att redigera den.</p><figure class="shot"><img class="" src="../../img/help/sv/set-rule-edit.webp" alt="Redigera en importregel" width="360" height="389" decoding="async" loading="lazy"><figcaption>Om beskrivningen innehåller de här orden, tilldela då den här kategorin.</figcaption></figure><p>En regel säger: <b>Om</b> beskrivningen innehåller vissa ord (och eventuellt riktning, belopp eller konto stämmer), <b>Då</b> <b>Tilldela kategori</b>, <b>Importera inte</b> eller registrera en <b>Överföring mellan konton</b>. Reglerna kontrolleras i listans ordning; den första som passar gäller.</p></section><section><h2 id="undo">Ångra en import</h2><p>Välj <b>Arkiv</b> › <b>Importhistorik…</b>. Varje import visas med fil, datum, konto och antal transaktioner. <b>Ångra…</b> tar bort importens transaktioner och de regler och kategorier den skapade.</p><figure class="shot"><img class="" src="../../img/help/sv/imp-history.webp" alt="Importhistorik" width="465" height="359" decoding="async" loading="lazy"><figcaption>Alla importer kan ångras.</figcaption></figure><p class="note"><span class="note-l">På iPhone och iPad:</span> öppna <b>Transaktioner</b> och välj Mer (…) › <b>Importera kontoutdrag…</b>. Importhistoriken finns i <b>Inställningar</b>.</p></section>
+      <nav class="pager" aria-label="Föregående / Nästa"><a class="prev" href="analytics.html"><span class="small">Föregående</span>Analys</a><a class="next" href="settings-sync-backup.html"><span class="small">Nästa</span>Inställningar, synkronisering och säkerhetskopior</a></nav>
+    </article>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Berguvo. Alla rättigheter förbehållna.</span>
+    <span class="foot-links">
+      <a href="../help/index.html">Support</a>
+      <a href="../privacy.html">Integritetspolicy</a>
+      <a href="../terms.html">Användarvillkor</a>
+      <a class="mail" href="#">Kontakt</a><noscript> (aktivera JavaScript för att se kontaktadressen)</noscript>
+    </span>
+    <span class="foot-links foot-langs">
+      <a href="../../help/import.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>
+      <a href="../../uk/help/import.html" hreflang="uk" lang="uk" onclick="try{localStorage.setItem('lang','uk')}catch(e){}">Українська</a>
+      <a href="../../fi/help/import.html" hreflang="fi" lang="fi" onclick="try{localStorage.setItem('lang','fi')}catch(e){}">Suomi</a>
+      <a href="../../no/help/import.html" hreflang="nb" lang="nb" onclick="try{localStorage.setItem('lang','no')}catch(e){}">Norsk</a>
+    </span>
+  </div>
+</footer>
+<script>document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.mail');
+if(!a)return;ev.preventDefault();var e=atob('bW9jLm92dWdyZWJAdHJvcHB1cw==').split('').reverse().join('');
+if(a.classList.contains('reveal'))a.textContent=e;location.href='mai'+'lto:'+e});</script>
+</body>
+</html>
