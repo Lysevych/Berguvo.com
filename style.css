@@ -27,6 +27,13 @@ a:hover{text-decoration:underline}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:48px;font-size:var(--s)}
 .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
 .brand img{border-radius:5px}
+/* The logo on hover, instead of an underline: the icon gives a springy little tilt and lifts with a soft glow,
+   and a gleam in the icon's colours runs once across the name. */
+.brand{background:linear-gradient(100deg,var(--ink) 0 38%,#30b456 46%,#ff9f0a 54%,var(--ink) 62% 100%) 100% 0/260% 100% no-repeat;-webkit-background-clip:text;background-clip:text}
+.brand img{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .45s ease}
+.brand:hover,.brand:focus-visible{text-decoration:none;color:transparent;background-position:0 0;transition:background-position .7s ease}
+.brand:hover img,.brand:focus-visible img{transform:rotate(-10deg) scale(1.15);box-shadow:0 4px 14px color-mix(in srgb,#30b456 45%,transparent)}
+@media (prefers-reduced-motion:reduce){.brand:hover,.brand:focus-visible{color:var(--ink);transition:none}.brand img{transition:none}.brand:hover img,.brand:focus-visible img{transform:none}}
 .nav nav{display:flex;gap:24px}
 .nav nav a,.foot a{color:var(--ink2)}
 .nav nav a:hover,.foot a:hover{color:var(--ink);text-decoration:none}
