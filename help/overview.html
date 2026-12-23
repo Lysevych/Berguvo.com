@@ -6,7 +6,7 @@
 <script>(function(){try{if(localStorage.getItem('lang'))return}catch(e){}
 var m={uk:'uk',fi:'fi',sv:'sv',nb:'no',nn:'no',no:'no'},l=navigator.languages||[navigator.language||''];
 for(var i=0;i<l.length;i++){var c=(l[i]||'').toLowerCase().split('-')[0];if(c==='en')return;
-if(m[c]){location.replace('../'+m[c]+'/help/'+location.pathname.split('/').pop()+location.hash);return}}})();</script>
+if(m[c]){document.documentElement.style.cssText='visibility:hidden;background:'+(matchMedia('(prefers-color-scheme:dark)').matches?'#000':'#fff');location.replace('../'+m[c]+'/help/'+location.pathname.split('/').pop()+location.hash);return}}})();</script>
 <title>Overview — Help — Berguvo</title>
 <meta name="description" content="Overview in Berguvo: balances, the daily budget, payments, debts and loans on one screen, and how to arrange its widgets.">
 <meta name="color-scheme" content="light dark">
