@@ -42,6 +42,10 @@ a:hover{text-decoration:underline}
 .hero{padding:80px 0 40px;overflow:hidden}
 .app-icon{width:96px;margin:0 auto 28px}
 .pill{display:inline-block;margin-top:30px;padding:12px 24px;border-radius:999px;background:var(--bg2);color:var(--ink)}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:30px 0 0}
+.badges a{display:block;line-height:0;border-radius:8px}
+.badges img{display:block;height:40px;width:auto}
+.badges a:hover{text-decoration:none;opacity:.85}
 .sec{padding:130px 0;overflow:hidden}
 .sec.alt{background:var(--bg2);padding-bottom:130px}
 .sec:last-of-type{padding-bottom:130px}
